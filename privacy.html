@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEFT App - Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+            background-color: #000;
+            color: #fff;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 48px 24px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        h1 {
+            font-family: 'SF Mono', 'Menlo', monospace;
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        .tagline {
+            color: #888;
+            font-size: 14px;
+        }
+
+        .last-updated {
+            color: #666;
+            font-size: 12px;
+            margin-top: 8px;
+        }
+
+        section {
+            margin-bottom: 36px;
+        }
+
+        h2 {
+            font-family: 'SF Mono', 'Menlo', monospace;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #fff;
+            border-bottom: 1px solid #333;
+            padding-bottom: 8px;
+        }
+
+        p {
+            color: #ccc;
+            margin-bottom: 14px;
+            font-size: 15px;
+        }
+
+        ul {
+            list-style: disc;
+            padding-left: 20px;
+            margin-bottom: 14px;
+        }
+
+        ul li {
+            color: #ccc;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        ul li::marker {
+            color: #666;
+        }
+
+        .highlight-box {
+            background: #111;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+            color: #999;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid #222;
+            margin-top: 48px;
+        }
+
+        footer p {
+            color: #666;
+            font-size: 12px;
+        }
+
+        footer a {
+            color: #888;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #fff;
+        }
+
+        a {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        a:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>LEFT</h1>
+            <p class="tagline">Privacy Policy</p>
+            <p class="last-updated">Last updated: November 2026</p>
+        </header>
+
+        <section>
+            <h2>Overview</h2>
+            <p>LEFT ("we", "our", or "the app") is a nutrition tracking application developed by Mindfork Labs. We are committed to protecting your privacy and handling your data with transparency and care.</p>
+            <p>This Privacy Policy explains how we collect, use, and protect your information when you use our app.</p>
+        </section>
+
+        <section>
+            <h2>Information We Collect</h2>
+            <p>We collect the following types of information:</p>
+            <ul>
+                <li><strong>Account Information:</strong> When you sign in with Apple, we receive your Apple ID identifier and optionally your email address if you choose to share it.</li>
+                <li><strong>Health and Nutrition Data:</strong> Food logs, meal entries, calorie counts, macronutrient data, hydration logs, and weight entries that you input into the app.</li>
+                <li><strong>Profile Information:</strong> Age, height, weight, gender, and activity level used to calculate your nutritional goals.</li>
+                <li><strong>Device Information:</strong> Basic device identifiers for app functionality and debugging purposes.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Apple Health (HealthKit)</h2>
+            <p>Connecting Apple Health is optional and part of LEFT Premium. You choose exactly which data types LEFT may read or write in the Health permission screen, and you can change this at any time in the Health app (Sharing &rarr; Apps &rarr; LEFT) or in iOS Settings.</p>
+            <p><strong>Data LEFT reads from Health</strong> (only if you allow it):</p>
+            <ul>
+                <li>Active energy and resting (basal) energy</li>
+                <li>Steps, exercise minutes and workouts</li>
+                <li>Body weight</li>
+            </ul>
+            <p>LEFT uses this data to show your activity and, if you turn on Dynamic Goal, to raise your daily calorie goal when you are more active. The detailed Health data stays on your device. Your daily active energy total and the weight read from Health are saved with that day's record, and are synced to your account when you are signed in, so your history matches across your devices.</p>
+            <p><strong>Data LEFT writes to Health</strong> (only if you turn on "Save meals to Health"): one daily total each for dietary energy, protein, carbohydrates and total fat, based on the meals you log in LEFT.</p>
+            <p>Health data is never used for advertising or marketing, never sold, and never shared with third parties. It is not used to train AI models and is not stored in iCloud by LEFT.</p>
+        </section>
+
+        <section>
+            <h2>How We Use Your Information</h2>
+            <p>Your information is used to:</p>
+            <ul>
+                <li>Provide personalized nutrition tracking and calorie calculations</li>
+                <li>Sync your data across your devices when signed in</li>
+                <li>Calculate your daily energy expenditure (TDEE) and nutritional goals</li>
+                <li>Generate insights and trends about your nutrition habits</li>
+                <li>Improve our app and AI-powered food parsing</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Data Storage and Security</h2>
+            <p>Your data is stored securely using industry-standard practices:</p>
+            <ul>
+                <li>Data is encrypted in transit using TLS/SSL</li>
+                <li>We use Supabase, a secure cloud database platform, for data storage</li>
+                <li>Authentication is handled through Apple's secure Sign in with Apple service</li>
+                <li>Your data is stored locally on your device and synced to the cloud only when you're signed in</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Data Sharing</h2>
+            <p>We do not sell, rent, or share your personal health data with third parties for marketing purposes.</p>
+            <p>We may share anonymized, aggregated data for analytics and app improvement. We may also share data when required by law or to protect our legal rights.</p>
+        </section>
+
+        <section>
+            <h2>Third-Party Services</h2>
+            <p>We use the following third-party services:</p>
+            <ul>
+                <li><strong>Supabase:</strong> Cloud database and authentication services</li>
+                <li><strong>OpenRouter/AI Services:</strong> For parsing natural language food descriptions (only the text you enter is processed; no personal identifiers are sent)</li>
+                <li><strong>Apple Sign In:</strong> For secure authentication</li>
+                <li><strong>RevenueCat:</strong> To manage LEFT Premium subscriptions (receives an anonymous app user ID and your App Store purchase status; no health or nutrition data)</li>
+                <li><strong>Apple Health:</strong> Only on your device and only with your permission, as described in the Apple Health section above</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Your Rights</h2>
+            <p>You have the right to:</p>
+            <ul>
+                <li><strong>Access:</strong> Request a copy of your data</li>
+                <li><strong>Delete:</strong> Delete your account and all associated data through Settings &gt; Account &gt; Delete Account, or by emailing us</li>
+                <li><strong>Portability:</strong> Request your data in a portable format</li>
+            </ul>
+            <div class="highlight-box">
+                <p>To exercise any of these rights, contact us at <a href="mailto:info@mindforklabs.com">info@mindforklabs.com</a></p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Data Retention</h2>
+            <p>We retain your data for as long as your account is active. When you delete your account, all your personal data is permanently removed from our servers within 30 days.</p>
+        </section>
+
+        <section>
+            <h2>Children's Privacy</h2>
+            <p>LEFT is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13. If you believe we have collected such information, please contact us immediately.</p>
+        </section>
+
+        <section>
+            <h2>Changes to This Policy</h2>
+            <p>We may update this Privacy Policy from time to time. We will notify you of any significant changes by updating the "Last updated" date at the top of this policy.</p>
+        </section>
+
+        <section>
+            <h2>Contact Us</h2>
+            <p>If you have questions about this Privacy Policy or our data practices, please contact us:</p>
+            <div class="highlight-box">
+                <p>Email: <a href="mailto:info@mindforklabs.com">info@mindforklabs.com</a></p>
+            </div>
+        </section>
+
+        <footer>
+            <p>LEFT by Mindfork Labs</p>
+            <p style="margin-top: 8px;">
+                <a href="support.html">Support</a>
+            </p>
+            <p style="margin-top: 16px;">&#169; 2025 Mindfork Labs. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
+

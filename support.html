@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEFT App - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+            background-color: #000;
+            color: #fff;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 48px 24px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        h1 {
+            font-family: 'SF Mono', 'Menlo', monospace;
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 8px;
+        }
+
+        .tagline {
+            color: #888;
+            font-size: 14px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-family: 'SF Mono', 'Menlo', monospace;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #fff;
+            border-bottom: 1px solid #333;
+            padding-bottom: 8px;
+        }
+
+        p {
+            color: #ccc;
+            margin-bottom: 16px;
+            font-size: 15px;
+        }
+
+        .contact-box {
+            background: #111;
+            border: 1px solid #333;
+            border-radius: 12px;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .contact-box p {
+            margin-bottom: 12px;
+        }
+
+        .email-link {
+            display: inline-block;
+            background: #fff;
+            color: #000;
+            text-decoration: none;
+            padding: 14px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: opacity 0.2s;
+        }
+
+        .email-link:hover {
+            opacity: 0.9;
+        }
+
+        .faq-item {
+            background: #111;
+            border: 1px solid #222;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 12px;
+        }
+
+        .faq-question {
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        .faq-answer {
+            color: #999;
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        .response-time {
+            background: #1a1a1a;
+            border-radius: 8px;
+            padding: 16px;
+            text-align: center;
+            margin-top: 24px;
+        }
+
+        .response-time p {
+            margin: 0;
+            color: #888;
+            font-size: 13px;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid #222;
+            margin-top: 48px;
+        }
+
+        footer p {
+            color: #666;
+            font-size: 12px;
+        }
+
+        footer a {
+            color: #888;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #fff;
+        }
+
+        ul {
+            list-style: disc;
+            padding-left: 20px;
+        }
+
+        ul li {
+            color: #888;
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+
+        ul li::marker {
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>LEFT</h1>
+            <p class="tagline">Support Center</p>
+        </header>
+
+        <section>
+            <h2>Contact Us</h2>
+            <div class="contact-box">
+                <p>Have a question, feedback, or need help?<br>We're here for you.</p>
+                <a href="mailto:info@mindforklabs.com" class="email-link">info@mindforklabs.com</a>
+                <div class="response-time">
+                    <p>We typically respond within 24-48 hours</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-item">
+                <p class="faq-question">How do I log my meals?</p>
+                <p class="faq-answer">Simply type what you ate in the input bar on the Today screen. Our AI will automatically parse the food items and calculate nutritional information.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">How do I sync my data across devices?</p>
+                <p class="faq-answer">Sign in with Apple to enable cloud sync. Your data will automatically sync across all your devices signed in with the same Apple ID.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">How do I delete my account and data?</p>
+                <p class="faq-answer">Go to Settings &gt; Account, then tap "Delete Account". This will permanently remove all your data from our servers. You can also email us at info@mindforklabs.com to request account deletion.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">Is my data secure?</p>
+                <p class="faq-answer">Yes. We use industry-standard encryption and secure authentication through Apple. Your personal health data is stored securely and never shared with third parties.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">The app isn't calculating my calories correctly. What should I do?</p>
+                <p class="faq-answer">Please contact us with details about the food item and the incorrect calculation. We're constantly improving our nutrition database and appreciate your feedback.</p>
+            </div>
+
+            <div class="faq-item">
+                <p class="faq-question">How do I update my goals or personal information?</p>
+                <p class="faq-answer">Go to Settings where you can update your weight, height, activity level, and nutritional goals at any time.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Report a Bug</h2>
+            <p>Found something that doesn't work as expected? Please email us with:</p>
+            <ul>
+                <li>A description of the issue</li>
+                <li>Steps to reproduce the problem</li>
+                <li>Your iOS version and device model</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Feature Requests</h2>
+            <p>We love hearing your ideas! Send us your feature suggestions and we'll consider them for future updates.</p>
+        </section>
+
+        <footer>
+            <p>LEFT by Mindfork Labs</p>
+            <p style="margin-top: 8px;">
+                <a href="privacy.html">Privacy Policy</a>
+            </p>
+            <p style="margin-top: 16px;">&#169; 2025 Mindfork Labs. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
+

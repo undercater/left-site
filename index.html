@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEFT - AI Calorie & Macro Tracker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+            background-color: #000;
+            color: #fff;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 48px 24px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        h1 {
+            font-family: 'SF Mono', 'Menlo', monospace;
+            font-size: 48px;
+            font-weight: 700;
+            letter-spacing: -1px;
+            margin-bottom: 12px;
+        }
+
+        .tagline {
+            color: #888;
+            font-size: 18px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            font-family: 'SF Mono', 'Menlo', monospace;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #fff;
+            border-bottom: 1px solid #333;
+            padding-bottom: 8px;
+        }
+
+        .features {
+            display: grid;
+            gap: 12px;
+        }
+
+        .feature-item {
+            background: #111;
+            border: 1px solid #222;
+            border-radius: 8px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .feature-icon {
+            font-size: 28px;
+            flex-shrink: 0;
+        }
+
+        .feature-content {
+            flex: 1;
+        }
+
+        .feature-title {
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 4px;
+            font-size: 15px;
+        }
+
+        .feature-desc {
+            color: #888;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        .download-section {
+            text-align: center;
+            margin: 48px 0;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: #fff;
+            color: #000;
+            text-decoration: none;
+            padding: 16px 40px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: opacity 0.2s;
+        }
+
+        .download-btn:hover {
+            opacity: 0.9;
+        }
+
+        .availability {
+            margin-top: 16px;
+            color: #666;
+            font-size: 13px;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 32px;
+            border-top: 1px solid #222;
+            margin-top: 48px;
+        }
+
+        footer p {
+            color: #666;
+            font-size: 12px;
+        }
+
+        footer a {
+            color: #888;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #fff;
+        }
+
+        .footer-links {
+            margin-bottom: 16px;
+        }
+
+        .footer-links a {
+            margin: 0 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>LEFT</h1>
+            <p class="tagline">AI-powered calorie & macro tracking</p>
+        </header>
+
+        <section>
+            <h2>Features</h2>
+            <div class="features">
+                <div class="feature-item">
+                    <span class="feature-icon">🤖</span>
+                    <div class="feature-content">
+                        <p class="feature-title">AI-Powered Logging</p>
+                        <p class="feature-desc">Just type what you ate. Our AI understands natural language and calculates nutrition automatically.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <span class="feature-icon">⚡</span>
+                    <div class="feature-content">
+                        <p class="feature-title">Quick & Easy</p>
+                        <p class="feature-desc">Log meals in seconds. No barcode scanning or searching through databases.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <span class="feature-icon">📊</span>
+                    <div class="feature-content">
+                        <p class="feature-title">Track Progress</p>
+                        <p class="feature-desc">Monitor your daily intake with clear charts and insights to reach your goals.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <span class="feature-icon">☁️</span>
+                    <div class="feature-content">
+                        <p class="feature-title">Cloud Sync</p>
+                        <p class="feature-desc">Sign in with Apple to sync your data across all your devices automatically.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="download-section">
+            <a href="https://apps.apple.com/tr/app/left-calorie-macro-tracker/id6756270262" class="download-btn">
+                Download on the App Store
+            </a>
+            <p class="availability">Available for iPhone and iPad</p>
+        </div>
+
+        <footer>
+            <div class="footer-links">
+                <a href="support.html">Support</a>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+            <p>LEFT by Mindfork Labs</p>
+            <p style="margin-top: 8px;">© 2025 Mindfork Labs. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
